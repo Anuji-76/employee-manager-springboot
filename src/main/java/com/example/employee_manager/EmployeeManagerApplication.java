@@ -1,3 +1,4 @@
+
 package com.example.employee_manager;
 
 import org.springframework.boot.SpringApplication;
@@ -9,5 +10,4 @@ public class EmployeeManagerApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(EmployeeManagerApplication.class, args);
 	}
-
 }
