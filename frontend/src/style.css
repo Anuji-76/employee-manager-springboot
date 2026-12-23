@@ -1,0 +1,52 @@
+body {
+  background: #f5f7fb;
+  color: #202b3c;
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell main {
+  flex: 1;
+}
+
+.stat-card,
+.form-card {
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.form-card {
+  max-width: 620px;
+  padding: 30px;
+  box-shadow: 0 8px 28px #172b4d0d;
+}
+
+.card {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.table thead th {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #5d6b82;
+}
+
+.navbar {
+  min-height: 64px;
+}
+
+.app-footer {
+  background: #212529;
+  color: #fff;
+  font-size: 0.85rem;
+  border-top: 1px solid #343a40;
+}
